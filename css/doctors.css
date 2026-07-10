@@ -1,0 +1,409 @@
+/*
+==========================================
+File Name : doctors.css
+Project   : Hospital Management System
+Developer : Mahbub Shohag
+Description : Doctors Page
+==========================================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:#f5f7fb;
+    color:#333;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+/*==========================================
+                NAVBAR
+==========================================*/
+
+.navbar{
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 7.5%;
+    background: linear-gradient(90deg, #0d6efd 0%, #3b82f6 100%);
+    box-shadow:0 18px 48px rgba(15, 23, 42, 0.14);
+
+}
+
+.logo{
+
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:26px;
+    list-style:none;
+
+}
+
+.nav-links li a{
+
+    color:rgba(255, 255, 255, 0.92);
+    font-weight:500;
+    transition: color 0.25s ease;
+
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+
+    color:#f8fafc;
+
+}
+
+.login-btn a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 24px;
+    background:#fff;
+    color:#0d6efd;
+    font-weight:700;
+    border-radius:999px;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.login-btn a:hover{
+    transform: translateY(-2px);
+    background: #eef2ff;
+}
+
+/*==========================================
+                HERO
+==========================================*/
+
+.hero{
+
+    color:#fff;
+    text-align:center;
+    padding:34px 18px 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.14);
+
+}
+
+.hero h1{
+
+    font-size:32px;
+    margin-bottom:10px;
+    max-width:720px;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.05;
+    color:black
+
+}
+
+.hero p{
+
+    max-width:680px;
+    margin:0 auto;
+    font-size:15.5px;
+    line-height:1.75;
+    opacity:.9;
+    color:black;
+
+}
+
+/*==========================================
+            SEARCH SECTION
+==========================================*/
+
+.search-section{
+
+    padding:40px 8%;
+
+}
+
+.search-section form{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+}
+
+.search-section input{
+
+    width:420px;
+    max-width:100%;
+    padding:14px 18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+
+}
+
+.search-section input:focus{
+
+    border-color:#0d6efd;
+
+}
+
+.search-section button{
+
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    padding:14px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+.search-section button:hover{
+
+    background:#0b5ed7;
+
+}
+
+/*==========================================
+            DOCTOR SECTION
+==========================================*/
+
+.doctor-section{
+
+    padding:20px 8% 70px;
+
+}
+
+.doctor-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+}
+
+/*==========================================
+            DOCTOR CARD
+==========================================*/
+
+.doctor-card{
+
+    background:linear-gradient(135deg,#7198d1,#739eef);
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.doctor-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.doctor-icon{
+
+    width:90px;
+    height:90px;
+    margin:auto;
+    margin-bottom:20px;
+    border-radius:50%;
+    background:#e8f1ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.doctor-icon i{
+
+    font-size:45px;
+    color:#0d6efd;
+
+}
+
+.doctor-card h2{
+
+    color:black;
+    margin-bottom:20px;
+    font-size:24px;
+
+}
+
+.doctor-info{
+
+    text-align:left;
+    margin-bottom:25px;
+
+}
+
+.doctor-info p{
+
+    margin-bottom:12px;
+    line-height:1.7;
+
+}
+
+.doctor-info strong{
+
+    color:#222;
+
+}
+
+/*==========================================
+            BUTTON
+==========================================*/
+
+.book-btn{
+
+    display:inline-block;
+    background:#0d6efd;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:8px;
+    transition:.3s;
+    font-weight:600;
+
+}
+
+.book-btn:hover{
+
+    background:#0b5ed7;
+
+}
+
+.book-btn i{
+
+    margin-right:8px;
+
+}
+
+/*==========================================
+            NO DOCTOR
+==========================================*/
+
+.no-doctor{
+
+    grid-column:1/-1;
+    background:#fff;
+    text-align:center;
+    padding:50px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.no-doctor i{
+
+    font-size:60px;
+    color:#dc3545;
+    margin-bottom:20px;
+
+}
+
+.no-doctor h2{
+
+    margin-bottom:15px;
+
+}
+
+.no-doctor p{
+
+    color:#666;
+
+}
+
+/*==========================================
+                FOOTER
+==========================================*/
+
+footer{
+
+    background:#0d6efd;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    font-size:15px;
+
+}
+
+/*==========================================
+            RESPONSIVE
+==========================================*/
+
+@media(max-width:768px){
+
+.navbar{
+
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.navbar ul{
+
+    flex-wrap:wrap;
+    justify-content:center;
+
+}
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+.search-section form{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.search-section button{
+
+    width:100%;
+
+}
+
+.search-section input{
+
+    width:100%;
+
+}
+
+}

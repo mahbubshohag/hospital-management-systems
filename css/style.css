@@ -1,0 +1,1004 @@
+/* =====================================================
+   Hospital Management System
+   Developer : Mahbub Shohag
+   Description : Main Stylesheet
+===================================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =====================
+   Reset
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =====================
+   Links
+===================== */
+
+a{
+    text-decoration:none;
+}
+
+/* =====================
+   Buttons
+===================== */
+
+.btn{
+    display:inline-block;
+    padding:12px 22px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:.3s;
+    color:#fff;
+    font-size:15px;
+}
+
+.btn-primary{
+    background:#0d6efd;
+}
+
+.btn-primary:hover{
+    background:#0b5ed7;
+}
+
+.btn-success{
+    background:#198754;
+}
+
+.btn-success:hover{
+    background:#157347;
+}
+
+.btn-warning{
+    background:#ffc107;
+    color:#000;
+}
+
+.btn-warning:hover{
+    background:#e0a800;
+}
+
+.btn-danger{
+    background:#dc3545;
+}
+
+.btn-danger:hover{
+    background:#bb2d3b;
+}
+
+/* =====================
+   Form
+===================== */
+
+form{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    margin-bottom:18px;
+    font-size:15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#0d6efd;
+}
+
+/* =====================
+   Tables
+===================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    margin-top:20px;
+}
+
+table th{
+    background:#0d6efd;
+    color:#fff;
+    padding:14px;
+}
+
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table tr:hover{
+    background:#f1f5ff;
+}
+
+/* =====================
+   Status
+===================== */
+
+.pending{
+    color:#f39c12;
+    font-weight:600;
+}
+
+.approved{
+    color:#198754;
+    font-weight:600;
+}
+
+.rejected{
+    color:#dc3545;
+    font-weight:600;
+}
+
+.completed{
+    color:#0d6efd;
+    font-weight:600;
+}
+
+/* =====================
+   Navbar
+===================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#0d6efd;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links li a{
+    color:#fff;
+    transition:.3s;
+}
+
+.nav-links li a:hover{
+    color:#ffd43b;
+}
+
+.login-btn a{
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:8px;
+    background:#fff;
+    color:#0d6efd;
+    font-weight:600;
+    transition:.3s;
+}
+
+.login-btn a:hover{
+    background:#eef2ff;
+}
+
+/* =====================
+   Homepage Sections
+===================== */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    padding:80px 8%;
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:56px;
+    line-height:1.02;
+    margin-bottom:24px;
+    color:#0f172a;
+}
+
+.hero p{
+    font-size:18px;
+    color:#475569;
+    margin-bottom:32px;
+    max-width:620px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:24px;
+    box-shadow:0 30px 70px rgba(15,23,42,.12);
+    display:block;
+}
+
+.about,
+.services,
+.departments{
+    padding:80px 8%;
+}
+
+.about{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.about-image,
+.about-content{
+    flex:1;
+    min-width:320px;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:24px;
+    box-shadow:0 30px 70px rgba(15,23,42,.12);
+    display:block;
+}
+
+.about-content h2{
+    font-size:40px;
+    margin-bottom:22px;
+    color:#0f172a;
+}
+
+.about-content p{
+    color:#475569;
+    margin-bottom:18px;
+    line-height:1.8;
+}
+
+.about-btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#0d6efd;
+    color:#fff;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.about-btn:hover{
+    background:#0b5ed7;
+}
+
+.services h2,
+.departments h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.service-container,
+.department-container{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(240px,1fr));
+    gap:24px;
+}
+
+.service-card,
+.department-card{
+    background:#fff;
+    padding:32px;
+    border-radius:24px;
+    box-shadow:0 20px 50px rgba(15,23,42,.08);
+    transition:.3s;
+}
+
+.service-card:hover,
+.department-card:hover{
+    transform:translateY(-6px);
+}
+
+.service-card .icon{
+    width:64px;
+    height:64px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:18px;
+    background:rgba(13,110,253,.1);
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.service-card h3,
+.department-card h3{
+    font-size:22px;
+    margin-bottom:14px;
+    color:#0d6efd;
+}
+
+.service-card p,
+.department-card p{
+    color:#475569;
+    line-height:1.8;
+}
+
+@media(max-width:992px){
+    .hero,
+    .about{
+        padding:60px 6%;
+        gap:40px;
+    }
+
+    .service-container,
+    .department-container{
+        grid-template-columns:repeat(2,minmax(240px,1fr));
+    }
+}
+
+@media(max-width:768px){
+    .navbar{
+        flex-wrap:wrap;
+        padding:18px 5%;
+        gap:20px;
+    }
+
+    .nav-links{
+        width:100%;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:12px;
+    }
+
+    .hero,
+    .about,
+    .services,
+    .departments{
+        padding:40px 5%;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .about{
+        flex-direction:column;
+    }
+
+    .service-container,
+    .department-container{
+        grid-template-columns:1fr;
+    }
+}
+
+/* =====================
+   Footer
+===================== */
+
+footer{
+    margin-top:60px;
+    padding:20px;
+    background:#0d6efd;
+    color:#fff;
+    text-align:center;
+}
+
+/* ==========================================
+   Login Page
+========================================== */
+
+.login-container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0d6efd,#4facfe);
+}
+
+.login-box{
+    width:420px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.login-box h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.login-logo{
+    text-align:center;
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.login-box input{
+    padding:14px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.login-box input:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 8px rgba(13,110,253,.3);
+}
+
+.login-box button{
+    width:100%;
+    padding:14px;
+    font-size:17px;
+    border-radius:8px;
+}
+
+.error{
+    color:#dc3545;
+    text-align:center;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+/* ==========================================
+   Login Page Advanced Design
+========================================== */
+
+.login-container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0d6efd,#6ec6ff);
+    padding:20px;
+}
+
+.login-box{
+    width:420px;
+    background:#fff;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.login-logo{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.login-logo span{
+    font-size:60px;
+}
+
+.login-box h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:30px;
+}
+
+.login-box input{
+    padding:14px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.login-box input:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 10px rgba(13,110,253,.3);
+}
+
+.login-box button{
+    width:100%;
+    padding:14px;
+    border-radius:8px;
+    font-size:16px;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    transform:translateY(-2px);
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box input{
+    padding-right:45px;
+}
+
+.password-box i{
+    position:absolute;
+    right:15px;
+    top:42%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#777;
+}
+
+/* =====================================
+   Admin Dashboard Colorful Design
+===================================== */
+
+
+.main-content{
+
+    margin-left:260px;
+    background:#f5f7fb;
+    padding:30px;
+    min-height:100vh;
+
+}
+
+
+/* Dashboard Header */
+
+.dashboard-title{
+
+    background:linear-gradient(135deg,#0d6efd,#4facfe);
+
+    color:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+
+
+.dashboard-title h2{
+
+    color:white;
+
+    margin:0;
+
+}
+
+.dashboard-title p{
+
+    color:white;
+
+    margin-top:8px;
+
+    opacity:.9;
+
+}
+
+
+
+/* Cards */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.card{
+
+    padding:30px;
+
+    border-radius:18px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* Card Colors */
+
+
+.card:nth-child(1){
+
+    background:linear-gradient(135deg,#0d6efd,#4facfe);
+
+}
+
+
+
+.card:nth-child(2){
+
+    background:linear-gradient(135deg,#198754,#56c596);
+
+}
+
+
+
+.card:nth-child(3){
+
+    background:linear-gradient(135deg,#6f42c1,#b07cff);
+
+}
+
+
+
+.card:nth-child(4){
+
+    background:linear-gradient(135deg,#fd7e14,#ffb067);
+
+}
+
+
+
+.card i{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+    color:white;
+
+}
+
+
+
+.card h3{
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+
+.card h1{
+
+    color:white;
+
+    font-size:45px;
+
+    margin-top:10px;
+
+}
+
+
+
+/* Appointment Table */
+
+
+.appointment-table{
+
+    width:100%;
+
+    margin-top:25px;
+
+    background:white;
+
+    overflow:hidden;
+    
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+
+
+.appointment-table th{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+
+
+.appointment-table td{
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+.appointment-table tr:hover{
+
+    background:#f1f7ff;
+
+}
+
+/* =====================================
+   Sidebar Design
+===================================== */
+
+
+
+.sidebar{
+
+    width:260px;
+
+    min-height:100vh;
+
+    background:linear-gradient(180deg,#0d6efd,#003f9e);
+
+    color:white;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    padding:25px;
+
+}
+
+
+
+.sidebar-logo{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+.sidebar-logo h2{
+
+    font-size:35px;
+
+    color:white;
+
+}
+
+
+
+.sidebar-logo p{
+
+    color:#dbe8ff;
+
+}
+
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+
+.sidebar ul li{
+
+    margin-bottom:15px;
+
+}
+
+
+
+.sidebar ul li a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+
+
+.sidebar ul li a:hover{
+
+    background:white;
+
+    color:#0d6efd;
+
+}
+
+
+
+.sidebar i{
+
+    margin-right:12px;
+
+}
+
+/* =====================================
+   Topbar Design
+===================================== */
+
+
+.topbar{
+
+    margin-left:260px;
+
+    height:75px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+
+
+
+.topbar-title i{
+
+    margin-right:10px;
+
+}
+
+
+
+.topbar-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    color:#555;
+
+    font-weight:600;
+
+}
+
+
+.topbar-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#0d6efd;
+
+}
+
+
+.topbar-user a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    background:#dc3545;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+}
+
+
+
+.topbar-user i{
+
+    color:#0d6efd;
+
+    font-size:22px;
+
+}
+
+
+
+
+.topbar-user a:hover{
+
+    background:#bb2d3b;
+
+}

@@ -1,0 +1,1627 @@
+/* =====================================================
+   Hospital Management System
+   Patient Panel Stylesheet
+   Developer : Mahbub Shohag
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   Reset
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f4ff;
+    color:#333;
+}
+
+/* =========================
+   Sidebar
+========================= */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+    overflow:auto;
+    background:linear-gradient(180deg,#7c3aed,#5b21b6);
+    color:#fff;
+    box-shadow:4px 0 20px rgba(0,0,0,.12);
+}
+
+.sidebar-logo{
+    padding:35px 20px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.sidebar-logo h2{
+    font-size:38px;
+    color:#fff;
+}
+
+.sidebar-logo p{
+    margin-top:10px;
+    color:#ede9fe;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-top:25px;
+}
+
+.sidebar ul li{
+    margin:8px 15px;
+}
+
+.sidebar ul li a{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:14px 18px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active{
+    background:#fff;
+    color:#7c3aed;
+    transform:translateX(5px);
+}
+
+.sidebar i{
+    width:24px;
+    text-align:center;
+}
+
+/* =========================
+   Topbar
+========================= */
+
+.topbar{
+    margin-left:260px;
+    height:75px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 35px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.topbar-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:22px;
+    font-weight:700;
+    color:#7c3aed;
+}
+
+.topbar-user{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    font-weight:600;
+}
+
+.topbar-user a{
+    background:#dc3545;
+    color:#fff;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.topbar-user a:hover{
+    background:#bb2d3b;
+}
+
+/* =========================
+   Main Content
+========================= */
+
+.main-content{
+    margin-left:260px;
+    padding:35px;
+    min-height:100vh;
+}
+
+/* =========================
+   Dashboard Header
+========================= */
+
+.dashboard-title{
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+    color:#fff;
+    padding:30px;
+    border-radius:18px;
+    margin-bottom:30px;
+    box-shadow:0 12px 30px rgba(124,58,237,.25);
+}
+
+.dashboard-title h2{
+    font-size:34px;
+    margin-bottom:10px;
+    color:#fff;
+}
+
+.dashboard-title p{
+    font-size:17px;
+}
+
+/* =========================
+   Dashboard Cards
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-bottom:35px;
+}
+
+
+.card{
+
+    background:#fff;
+    padding:30px 20px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.card i{
+
+    font-size:38px;
+    color:#7c3aed;
+    margin-bottom:15px;
+
+}
+
+
+.card h3{
+    font-size:17px;
+    color:#334155;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+
+.card h1{
+    font-size:38px;
+    color:#111827;
+    font-weight:700;
+}
+
+
+/* =========================
+   Appointment Table
+========================= */
+
+
+.table-container{
+
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+.table-title{
+
+    font-size:22px;
+    color:#7c3aed;
+    margin-bottom:20px;
+
+}
+
+
+.appointment-table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+.appointment-table th{
+
+    background:#7c3aed;
+    color:white;
+    padding:15px;
+    text-align:left;
+
+}
+
+
+.appointment-table td{
+
+    padding:15px;
+    border-bottom:1px solid #eee;
+
+}
+
+
+.appointment-table tr:hover{
+
+    background:#faf5ff;
+
+}
+
+
+
+/* =========================
+   Appointment Status
+========================= */
+
+
+.status{
+
+    padding:7px 15px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+
+}
+
+
+.status.pending{
+
+    background:#fef3c7;
+    color:#92400e;
+
+}
+
+
+.status.approved{
+
+    background:#dcfce7;
+    color:#166534;
+
+}
+
+
+.status.completed{
+
+    background:#dbeafe;
+    color:#1e40af;
+
+}
+
+
+
+/* =========================
+   Responsive
+========================= */
+
+
+@media(max-width:1200px){
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:0;
+        overflow:hidden;
+
+    }
+
+
+    .topbar,
+    .main-content{
+
+        margin-left:0;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .table-container{
+
+        overflow-x:auto;
+
+    }
+
+
+}
+
+/* =========================
+   Appointment Form
+========================= */
+
+
+.table-container form{
+
+    width:100%;
+
+}
+
+
+
+.table-container label{
+
+    display:block;
+    font-size:16px;
+    font-weight:600;
+    color:#334155;
+    margin-bottom:8px;
+
+}
+
+
+
+.table-container input,
+.table-container select,
+.table-container textarea{
+
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    font-family:'Poppins',sans-serif;
+    outline:none;
+    transition:.3s;
+    background:#fff;
+
+}
+
+
+
+.table-container input:focus,
+.table-container select:focus,
+.table-container textarea:focus{
+
+    border-color:#7c3aed;
+    box-shadow:0 0 0 3px rgba(124,58,237,.15);
+
+}
+
+
+
+.table-container textarea{
+
+    resize:none;
+
+}
+
+
+
+/* =========================
+   Appointment Button
+========================= */
+
+
+.table-container button{
+
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+
+.table-container button:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(124,58,237,.3);
+
+}
+
+
+
+/* =========================
+   Back Button
+========================= */
+
+
+.table-container a{
+
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#7c3aed;
+    font-weight:600;
+
+}
+
+
+
+.table-container a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/* =========================
+   Success Message
+========================= */
+
+
+.success-message{
+
+    background:#dcfce7;
+    color:#166534;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-weight:600;
+
+}
+
+
+.error-message{
+
+    background:#fee2e2;
+    color:#991b1b;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Patient Profile Page
+========================================== */
+
+
+
+.profile-page{
+
+padding:30px;
+
+}
+
+
+
+
+/* Profile Header */
+
+
+.profile-header{
+
+background: #7c3aed;
+
+padding:25px;
+
+border-radius:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+margin-bottom:25px;
+
+}
+
+
+
+.profile-image{
+
+width:90px;
+
+height:90px;
+
+background:#67b6eb;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:40px;
+
+}
+
+
+
+
+.profile-header h2{
+
+margin:0;
+
+font-size:26px;
+
+color:#fff;
+
+}
+
+
+
+.profile-header p{
+
+color:rgba(255,255,255,0.85);
+
+margin:8px 0;
+
+}
+
+
+
+
+.active-status{
+
+background:#2ecc71;
+
+color:white;
+
+padding:6px 15px;
+
+border-radius:20px;
+
+font-size:14px;
+
+}
+
+
+
+
+
+
+/* Profile Card */
+
+
+.profile-card{
+
+
+background: linear-gradient(135deg, #ede9fe, #d8b4fe);
+
+padding:25px;
+
+border-radius:15px;
+
+margin-bottom:25px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+
+}
+
+
+
+
+.profile-card h3{
+
+margin-bottom:25px;
+
+color:#333;
+
+font-size:20px;
+
+}
+
+
+
+.profile-card h3 i{
+
+color:#3498db;
+
+margin-right:10px;
+
+}
+
+
+
+
+
+
+/* Grid */
+
+
+.profile-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:25px;
+
+}
+
+
+
+.profile-grid div{
+
+background:#f8f9fa;
+
+padding:15px;
+
+border-radius:10px;
+
+}
+
+
+
+.profile-grid label{
+
+font-weight:bold;
+
+color:#555;
+
+font-size:14px;
+
+}
+
+
+
+.profile-grid p{
+
+margin-top:8px;
+
+color:#333;
+
+}
+
+
+
+
+
+
+
+/* Buttons */
+
+
+.profile-action{
+
+display:flex;
+
+gap:15px;
+
+}
+
+
+
+.edit-btn,
+.back-btn{
+
+
+padding:12px 25px;
+
+border-radius:8px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+.edit-btn{
+
+background:#3498db;
+
+color:white;
+
+}
+
+
+
+.back-btn{
+
+background:#555;
+
+color:white;
+
+}
+
+
+
+
+
+.edit-btn:hover{
+
+background:#2980b9;
+
+}
+
+
+
+.back-btn:hover{
+
+background:#333;
+
+}
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:768px){
+
+
+.profile-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+.profile-header{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+
+.profile-action{
+
+flex-direction:column;
+
+}
+
+
+}
+
+
+/* ===============================
+   EDIT PROFILE PAGE
+================================ */
+
+
+.edit-profile-container{
+
+background: linear-gradient(135deg, #f5f3ff, #c4b5fd);
+
+padding:30px;
+
+margin:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+
+
+.edit-profile-container h2{
+
+margin-bottom:25px;
+
+color:#333;
+
+}
+
+
+
+
+.edit-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+
+
+
+
+.form-group{
+
+margin-bottom:20px;
+
+}
+.form{
+    background: linear-gradient(135deg, #f5f3ff, #c4b5fd);
+}
+
+.form-group label{
+
+display:block;
+
+font-weight:bold;
+
+margin-bottom:8px;
+
+color:#555;
+
+}
+
+
+
+
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+width:100%;
+background: linear-gradient(135deg, #f5f3ff, #c4b5fd);
+padding:12px;
+
+border:1px solid #ddd;
+
+border-radius:8px;
+
+font-size:15px;
+
+}
+
+
+
+
+.form-group textarea{
+
+height:100px;
+
+resize:none;
+
+}
+
+
+
+
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+
+outline:none;
+
+border-color:#3498db;
+
+}
+
+
+
+
+
+
+
+.success-message{
+
+background:#2ecc71;
+
+color:white;
+
+padding:12px;
+
+border-radius:8px;
+
+margin-bottom:20px;
+
+}
+
+
+
+
+.update-btn,
+.cancel-btn{
+
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:8px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+cursor:pointer;
+
+margin-right:10px;
+
+}
+
+
+
+
+
+.update-btn{
+
+background:#2978adf1;
+
+color:white;
+
+}
+
+
+
+.cancel-btn{
+
+background:#555;
+
+color:white;
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+.edit-grid{
+
+grid-template-columns:1fr;
+
+}
+}
+
+
+/* =================================
+   MY APPOINTMENT PAGE
+================================= */
+
+
+.cancel-btn{
+
+background:#e74c3c;
+
+color:white;
+
+padding:7px 15px;
+
+border-radius:6px;
+
+text-decoration:none;
+
+font-size:14px;
+
+}
+
+
+.cancel-btn:hover{
+
+background:#c0392b;
+
+}
+
+
+
+.status.pending{
+
+background:#fff3cd;
+
+color:#856404;
+
+}
+
+
+.status.approved{
+
+background:#d4edda;
+
+color:#155724;
+
+}
+
+
+.status.completed{
+
+background:#cce5ff;
+
+color:#004085;
+
+}
+
+
+.status.cancelled{
+
+background:#f8d7da;
+
+color:#721c24;
+
+}
+
+/*==========================================
+    PATIENT REGISTRATION PAGE
+==========================================*/
+
+.register-page{
+
+    min-height:100vh;
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+
+}
+
+
+.register-card{
+
+    width:100%;
+    max-width:700px;
+    background:#ffffff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+
+.register-header{
+
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+
+.register-icon{
+
+    font-size:60px;
+    color:#7c3aed;
+    margin-bottom:15px;
+
+}
+
+
+.register-header h2{
+
+    font-size:30px;
+    color:#1f2937;
+    margin-bottom:8px;
+
+}
+
+
+.register-header p{
+
+    color:#4b5563;
+    font-size:15px;
+
+}
+
+
+
+/* Message */
+
+.register-message{
+
+    background:#e9d5ff;
+    color:#5b21b6;
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    margin-bottom:20px;
+    font-weight:600;
+
+}
+
+
+
+/* Form */
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+
+.input-group label{
+
+    display:block;
+    margin-bottom:8px;
+    color:#333;
+    font-weight:600;
+
+}
+
+
+.input-group label i{
+
+    color:#0d6efd;
+    margin-right:8px;
+
+}
+
+
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+
+    width:100%;
+    padding:13px 15px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+
+
+.input-group textarea{
+
+    resize:none;
+    height:100px;
+
+}
+
+
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+
+    border-color:#7c3aed;
+    box-shadow:0 0 8px rgba(124,58,237,.25);
+
+}
+
+
+
+/* Two Column */
+
+.row{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+
+}
+
+
+
+/* Button */
+
+.register-btn{
+
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+.register-btn:hover{
+
+    background:linear-gradient(135deg,#6d28d9,#9333ea);
+
+}
+
+
+.register-btn i{
+
+    margin-right:8px;
+
+}
+
+
+
+/* Login Link */
+
+.login-link{
+
+    text-align:center;
+    margin-top:20px;
+    font-size:15px;
+    color:#555;
+
+}
+
+
+.login-link a{
+
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .register-card{
+
+        padding:25px;
+
+    }
+
+    .row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .register-header h2{
+
+        font-size:24px;
+
+    }
+
+    .register-icon{
+
+        font-size:50px;}
+    }
+
+
+
+
+
+    /*
+==========================================
+File Name : login.css
+Project   : Hospital Management System
+Developer : Mahbub Shohag
+Description : Patient Login Page
+==========================================
+*/
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+
+}
+
+
+body.login-page{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+
+}
+
+
+
+/*=============================
+        Login Container
+=============================*/
+
+.login-container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+}
+
+
+
+/*=============================
+          Login Box
+=============================*/
+
+.login-box{
+
+    width:100%;
+    max-width:430px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+
+
+/*=============================
+            Logo
+=============================*/
+
+.login-logo{
+
+    width:90px;
+    height:90px;
+    margin:auto;
+    margin-bottom:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:45px;
+
+    background:#eaf4ff;
+
+    border-radius:50%;
+
+}
+
+
+
+/*=============================
+          Heading
+=============================*/
+
+.login-box h1{
+
+    text-align:center;
+    color:#0f4c81;
+    font-size:28px;
+    margin-bottom:10px;
+
+}
+
+
+.login-box p{
+
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+
+}
+
+
+
+/*=============================
+        Error Message
+=============================*/
+
+.error{
+
+    background:#ffe5e5;
+    color:#d63031;
+    padding:12px;
+    border-radius:8px;
+    text-align:center;
+    margin-bottom:20px;
+    font-weight:600;
+
+}
+
+
+
+/*=============================
+           Label
+=============================*/
+
+label{
+
+    display:block;
+    margin-bottom:8px;
+    color:#333;
+    font-weight:600;
+
+}
+
+
+
+/*=============================
+        Input Field
+=============================*/
+
+input{
+
+    width:100%;
+    padding:13px 15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    margin-bottom:18px;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+
+input:focus{
+
+    border-color:#0f4c81;
+    box-shadow:0 0 8px rgba(15,76,129,.25);
+
+}
+
+
+
+/*=============================
+      Password Box
+=============================*/
+
+.password-box{
+
+    position:relative;
+
+}
+
+
+.password-box input{
+
+    padding-right:45px;
+
+}
+
+
+.password-box i{
+
+    position:absolute;
+    right:15px;
+    top:40%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#777;
+    font-size:18px;
+
+}
+
+
+.password-box i:hover{
+
+    color:#0f4c81;
+
+}
+
+
+
+/*=============================
+          Button
+=============================*/
+
+button{
+
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#0f4c81;
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:10px;
+
+}
+
+
+button:hover{
+
+    background:#0b3b64;
+
+}
+
+
+
+/*=============================
+      Register Link
+=============================*/
+
+.register-link{
+
+    text-align:center;
+    margin-top:20px;
+    color:#555;
+
+}
+
+
+.register-link a{
+
+    color:#0f4c81;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+.register-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/*=============================
+        Responsive
+=============================*/
+
+@media(max-width:576px){
+
+.login-box{
+
+    padding:30px 25px;
+
+}
+
+.login-box h1{
+
+    font-size:24px;
+
+}
+
+.login-logo{
+
+    width:75px;
+    height:75px;
+    font-size:38px;
+
+}
+
+}

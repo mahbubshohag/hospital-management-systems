@@ -1,0 +1,343 @@
+/*
+==========================================
+File Name : login_selection.css
+Project   : Hospital Management System
+Developer : Mahbub Shohag
+Description : Login Selection Page
+==========================================
+*/
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+
+}
+
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f4c81,#4facfe);
+
+}
+
+
+
+/*==========================================
+        Main Container
+==========================================*/
+
+.selection-container{
+
+    width:100%;
+    padding:40px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+
+/*==========================================
+        Selection Box
+==========================================*/
+
+.selection-box{
+
+    width:100%;
+    max-width:1100px;
+    background:#ffffff;
+    border-radius:20px;
+    padding:45px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+}
+
+
+
+/*==========================================
+        Header
+==========================================*/
+
+.selection-header{
+
+    text-align:center;
+    margin-bottom:40px;
+
+}
+
+
+.selection-icon{
+
+    font-size:65px;
+    color:#0f4c81;
+    margin-bottom:15px;
+
+}
+
+
+.selection-header h1{
+
+    font-size:34px;
+    color:#0f4c81;
+    margin-bottom:10px;
+
+}
+
+
+.selection-header p{
+
+    color:#666;
+    font-size:18px;
+
+}
+
+
+
+/*==========================================
+        Login Cards
+==========================================*/
+
+.login-cards{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+
+/*==========================================
+        Card
+==========================================*/
+
+.login-card{
+
+    text-decoration:none;
+    color:#222;
+    background:#fff;
+    border-radius:15px;
+    padding:35px 25px;
+    text-align:center;
+    border:2px solid #e8e8e8;
+    transition:.35s;
+
+}
+
+
+.login-card i{
+
+    font-size:55px;
+    margin-bottom:20px;
+
+}
+
+
+.login-card h2{
+
+    font-size:24px;
+    margin-bottom:12px;
+
+}
+
+
+.login-card p{
+
+    color:#666;
+    line-height:1.7;
+    font-size:15px;
+
+}
+
+
+
+/*==========================================
+        Hover Effect
+==========================================*/
+
+.login-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+
+
+/*==========================================
+        Patient
+==========================================*/
+
+.patient i{
+
+    color:#0d6efd;
+
+}
+
+
+.patient:hover{
+
+    border-color:#0d6efd;
+    background:#eef5ff;
+
+}
+
+
+
+/*==========================================
+        Doctor
+==========================================*/
+
+.doctor i{
+
+    color:#198754;
+
+}
+
+
+.doctor:hover{
+
+    border-color:#198754;
+    background:#eefcf5;
+
+}
+
+
+
+/*==========================================
+        Admin
+==========================================*/
+
+.admin i{
+
+    color:#dc3545;
+
+}
+
+
+.admin:hover{
+
+    border-color:#dc3545;
+    background:#fff2f2;
+
+}
+
+
+
+/*==========================================
+        Back Home
+==========================================*/
+
+.back-home{
+
+    margin-top:40px;
+    text-align:center;
+
+}
+
+
+.back-home a{
+
+    display:inline-block;
+    text-decoration:none;
+    background:#0f4c81;
+    color:#fff;
+    padding:13px 28px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+
+.back-home a:hover{
+
+    background:#0b3b64;
+
+}
+
+
+.back-home i{
+
+    margin-right:8px;
+
+}
+
+
+
+/*==========================================
+        Responsive
+==========================================*/
+
+@media(max-width:992px){
+
+.login-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.selection-box{
+
+    padding:35px;
+
+}
+
+}
+
+
+@media(max-width:576px){
+
+.selection-box{
+
+    padding:25px;
+
+}
+
+.selection-header h1{
+
+    font-size:28px;
+
+}
+
+.selection-header p{
+
+    font-size:16px;
+
+}
+
+.selection-icon{
+
+    font-size:55px;
+
+}
+
+.login-card{
+
+    padding:25px 20px;
+
+}
+
+.login-card i{
+
+    font-size:45px;
+
+}
+
+.login-card h2{
+
+    font-size:21px;
+
+}
+
+}

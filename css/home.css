@@ -1,0 +1,429 @@
+/* =====================================================
+   Hospital Management System
+   Homepage Stylesheet
+   Developer : Generated
+   Description : Homepage design for index.php
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f6ff;
+    color: #1f2937;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 7.5%;
+    background: linear-gradient(90deg, #0d6efd 0%, #3b82f6 100%);
+    box-shadow: 0 18px 48px rgba(15, 23, 42, 0.14);
+}
+
+.logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 26px;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: rgba(255, 255, 255, 0.92);
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.nav-links li a:hover {
+    color: #f8fafc;
+}
+
+.login-btn a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    background: #fff;
+    color: #0d6efd;
+    font-weight: 700;
+    border-radius: 999px;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.login-btn a:hover {
+    transform: translateY(-2px);
+    background: #eef2ff;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 7.5%;
+}
+
+.hero-content h1 {
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 0.95;
+    color: #0f172a;
+    margin-bottom: 24px;
+}
+
+.hero-content p {
+    max-width: 680px;
+    font-size: 1.05rem;
+    color: #475569;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #3b82f6 100%);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.92);
+    color: #0d6efd;
+    border: 1px solid rgba(13, 110, 253, 0.16);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    background: #f8fbff;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 32px;
+    box-shadow: 0 30px 90px rgba(15, 23, 42, 0.16);
+    object-fit: cover;
+    display: block;
+}
+
+.about,
+.services,
+.departments {
+    padding: 80px 7.5%;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 32px;
+    box-shadow: 0 30px 90px rgba(15, 23, 42, 0.12);
+    display: block;
+}
+
+.about-content h2,
+.services h2,
+.departments h2 {
+    color: #0f172a;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    margin-bottom: 24px;
+}
+
+.about-content p {
+    color: #475569;
+    margin-bottom: 20px;
+    max-width: 720px;
+}
+
+.about-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.about-btn:hover {
+    transform: translateY(-2px);
+    background: #1d4ed8;
+}
+
+.service-container,
+.department-container {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(3, minmax(240px, 1fr));
+}
+
+.service-card {
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+    padding: 32px;
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border:1px solid transparent;
+}
+
+.service-card:hover,
+.department-card:hover {
+    background: linear-gradient(135deg, #bae6fd, #7dd3fc);
+    transform: translateY(-6px);
+    box-shadow: 0 32px 80px rgba(15, 23, 42, 0.14);
+}
+
+.department-card {
+    background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+    padding: 32px;
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border:1px solid transparent;
+}
+
+
+.service-card .icon,
+.department-card .icon {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: rgba(13, 110, 253, 0.12);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.service-card h3,
+.department-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+    color: #0d6efd;
+}
+
+.service-card p,
+.department-card p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 30px 7.5%;
+    text-align: center;
+    background: #0d6efd;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.contact {
+    background: #f8fbff;
+    padding: 70px 7.5%;
+    text-align: center;
+}
+
+.contact-content h2 {
+    color: #0f172a;
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    margin-bottom: 18px;
+}
+
+.contact-content p {
+    color: #475569;
+    max-width: 720px;
+    margin: 0 auto 12px;
+    line-height: 1.8;
+}
+
+.login-options {
+    padding: 80px 7.5%;
+    background: #eef4ff;
+}
+
+.login-options .section-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.login-options .section-header h2 {
+    font-size: clamp(2.5rem, 3.5vw, 3.5rem);
+    color: #0f172a;
+    margin-bottom: 18px;
+}
+
+.login-options .section-header p {
+    color: #475569;
+    font-size: 1rem;
+}
+
+.login-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.login-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 32px 90px rgba(15, 23, 42, 0.12);
+    border-color: rgba(13, 110, 253, 0.18);
+}
+
+.login-card-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+    background: rgba(13, 110, 253, 0.1);
+}
+
+.login-card h3 {
+    font-size: 1.55rem;
+    color: #0d6efd;
+}
+
+.login-card p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+.admin-card .login-card-icon {
+    background: rgba(13, 110, 253, 0.12);
+}
+
+.doctor-card .login-card-icon {
+    background: rgba(16, 185, 129, 0.12);
+}
+
+.patient-card .login-card-icon {
+    background: rgba(168, 85, 247, 0.12);
+}
+
+@media (max-width: 1080px) {
+    .hero,
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .about,
+    .services,
+    .departments,
+    .login-options {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 5%;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 14px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 5%;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    .about,
+    .services,
+    .departments,
+    .login-options,
+    .contact {
+        padding: 50px 5%;
+    }
+
+    .service-container,
+    .department-container,
+    .login-cards {
+        grid-template-columns: 1fr;
+    }
+}
